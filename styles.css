@@ -1,0 +1,16 @@
+body {
+    font-family: crete Round, Serif;
+    margin: 0;
+}
+
+header {
+    background-color: bisque;
+    padding: 1rem 10px;
+    text-align: center;
+}
+
+header span {
+    color: black;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
